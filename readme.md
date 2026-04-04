@@ -36,6 +36,17 @@
 # Installation
 
     1. Clone repo
+
+    2. Create a '.env' file in root directory
+        Set your credentials as your requirement:
+        SAUCE_USERNAME=standard_user
+        SAUCE_PASSWORD=secret_sauce
+        WRONG_SAUCE_USERNAME=wrong_user
+        WRONG_SAUCE_PASSWORD=wronmg_sauce
+
+        BASE_URL_SAUCEDEMO= https://www.saucedemo.com
+        BASE_URL_API=https://petstore.swagger.io/v2
+
     2. Create virtual environment
         python3 -m venv .venv
         source .venv/bin/activate

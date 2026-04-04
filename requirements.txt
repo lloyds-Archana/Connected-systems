@@ -7,3 +7,6 @@ tenacity
 
 # Reporting
 allure-behave
+
+# Environment Variables
+python-dotenv

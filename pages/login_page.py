@@ -2,8 +2,8 @@ class LoginPage:
     def __init__(self, page):
         self.page = page
 
-    def load(self):
-        self.page.goto("https://www.saucedemo.com")
+    def load(self, url):
+        self.page.goto(url)
         self.page.wait_for_selector("#user-name")
 
     def login(self, username, password):
