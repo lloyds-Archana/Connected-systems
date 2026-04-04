@@ -3,3 +3,9 @@ playwright
 requests
 faker
 pytest
+
+# Retry
+tenacity
+
+# Reporting
+allure-behave

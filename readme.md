@@ -1,25 +1,63 @@
 # Setup Instructions
 
-## Prerequisites
+# Tech Stack
+    UI Automation -> Playwright
+    API Testing -> Requests
+    BDD -> Behave
+    Reporting -> Allure
+    Retry -> Tenacity
+    Language -> Python
 
-- Python 3.9+
-- Node.js 16+
-- Mac/Linux/Windows
+# Prerequisites
+    - Python 3.9+
+    - Node.js 16+ (for playwright browsers)
+    - Mac/Linux/Windows
+
+# Check SSL on MACOS 
+    On MAC by default python uses LibreSSL, which is incompatible 
+    Verify using -> 
+    python3 -c "import ssl;
+    print(ssl.OPENSSL_VERSION)
+    
+    If you see OpenSSL 3.x.x then fine or else follow below steps
+
+    1. Install homebrew 
+        /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"  
+
+    2. Install OpenSSL
+        brew install openssl@3
+
+    3. Install Python linked with OpenSSL
+        brew install python
+
+    4. Verify now
+        python3 -c "import ssl;
+        print(ssl.OPENSSL_VERSION)
 
 # Installation
 
-1. Clone repo
-2. Create virtual environment
-    python3 -m venv .venv
-    source .venv/bin/activate
+    1. Clone repo
+    2. Create virtual environment
+        python3 -m venv .venv
+        source .venv/bin/activate
 
-3. Install dependencies
-    pip install -r requirements.txt
+    3. Install dependencies
+        pip install -r requirements.txt
 
-4. Install Playwright browsers
-    python3 -m playwright install
+    4. Install Playwright browsers
+        python3 -m playwright install
 
-## Run test
+    5. Install Allure (Mac)
+        brew install allure
 
+# Run test
     behave
-    
+
+# Run with allure report
+    behave -f allure_behave.formatter:AllureFormatter -o reports/allure-results   
+
+# Open allure report dashboard
+    allure serve reports/allure-results
+
+# Screenshots on failure 
+    screenshots are automatically captured for failed steps and attached to allure reports.
