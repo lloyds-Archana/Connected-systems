@@ -1,8 +1,6 @@
 behave
 playwright
 requests
-faker
-pytest
 
 # Retry
 tenacity

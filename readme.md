@@ -16,8 +16,7 @@
 # Check SSL on MACOS 
     On MAC by default python uses LibreSSL, which is incompatible 
     Verify using -> 
-    python3 -c "import ssl;
-    print(ssl.OPENSSL_VERSION)
+    python3 -c "import ssl; print(ssl.OPENSSL_VERSION)"
     
     If you see OpenSSL 3.x.x then fine or else follow below steps
 
