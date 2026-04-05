@@ -26,6 +26,3 @@ screenshots/
 
 # VS Code Settings
 .vscode/
-
-# Environment Variables
-.env

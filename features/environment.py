@@ -16,7 +16,7 @@ def after_scenario(context, scenario):
 def after_all(context):
     context.browser.close()
     context.playwright.stop()
-    
+
 def after_step(context, step):
     if step.status == "failed":
         if hasattr(context, 'page'):
